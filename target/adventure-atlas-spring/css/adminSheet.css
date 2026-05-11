@@ -1,0 +1,130 @@
+/* viewAllUsers sheet */
+.admin-body {
+	font-family: Arial, sans-serif;
+	margin: 20px;
+	background-color: #f4f4f4;
+	color: #333;
+}
+
+/* Page title styling */
+.page-title {
+	color: #0056b3;
+}
+
+/* Styles for general action links */
+.action-link {
+	display: inline-block;
+	margin-bottom: 15px;
+	color: #007bff;
+	text-decoration: none;
+	font-weight: bold;
+	padding: 5px 0; /* Add some padding for better click area */
+}
+
+.action-link:hover {
+	text-decoration: underline;
+}
+
+/* Specific styling for the home link (optional, if you want different styles) */
+.home-link {
+	/* Styles specific to home link if needed, otherwise inherits from .action-link */
+	
+}
+
+/* Specific styling for the delete link (optional, if you want different styles) */
+.delete-link {
+	color: #dc3545; /* Red color for delete action */
+	margin-left: 15px; /* Add some space from the home link */
+}
+
+.delete-link:hover {
+	color: #c82333; /* Darker red on hover */
+}
+
+/* Table styling */
+.user-table {
+	width: 100%;
+	border-collapse: collapse;
+	margin-top: 20px;
+	background-color: #fff;
+	box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+/* Table header styling */
+.table-header {
+	/* No direct styling here, th styles will apply */
+	
+}
+
+.table-header-cell {
+	border: 1px solid #ddd;
+	padding: 10px;
+	text-align: left;
+	background-color: #007bff;
+	color: white;
+}
+
+/* Table body styling */
+.table-body {
+	/* No direct styling here, tr/td styles will apply */
+	
+}
+
+/* Table row styling */
+.table-row:nth-child(even) {
+	background-color: #f2f2f2;
+}
+
+/* Table data cell styling */
+.table-data-cell {
+	border: 1px solid #ddd;
+	padding: 10px;
+	text-align: left;
+}
+
+/* Styling for the "No users found" row */
+.no-data-row .no-data-message {
+	font-style: italic;
+	text-align: center;
+	color: #888;
+}
+
+/* admin dashboard sheet */
+/* Simple CSS for buttons - you can expand this */
+.admin-button {
+	display: inline-block;
+	padding: 10px 20px;
+	margin: 5px;
+	font-size: 16px;
+	cursor: pointer;
+	text-align: center;
+	text-decoration: none;
+	outline: none;
+	color: #fff;
+	background-color: #4CAF50; /* Green */
+	border: none;
+	border-radius: 5px;
+	box-shadow: 0 4px #999;
+}
+
+.admin-button:hover {
+	background-color: #45a049;
+}
+
+.admin-button:active {
+	background-color: #3e8e41;
+	box-shadow: 0 2px #666;
+	transform: translateY(2px);
+}
+
+.delete-button {
+	background-color: #f44336; /* Red */
+}
+
+.delete-button:hover {
+	background-color: #da190b;
+}
+
+.delete-button:active {
+	background-color: #b01509;
+}
